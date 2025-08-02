@@ -1,0 +1,28 @@
+{
+  "train_loss": [
+    0.3300516173243523,
+    0.1555892013013363,
+    0.10047878921031952,
+    0.07432636320590973,
+    0.05626367665827274,
+    0.04458741173148155,
+    0.0379072979092598,
+    0.03383422214537859,
+    0.031266567297279835,
+    0.02759893797338009
+  ],
+  "test_loss": 0.02733736236890157,
+  "auroc": 0.5392287234042553,
+  "classification_report": "              precision    recall  f1-score   support\n\n           0       0.40      0.94      0.56        32\n           1       0.50      0.04      0.08        47\n\n    accuracy                           0.41        79\n   macro avg       0.45      0.49      0.32        79\nweighted avg       0.46      0.41      0.27        79\n",
+  "args": {
+    "model_name": "Autoencoder_v2",
+    "batch_size": 32,
+    "epochs": 10,
+    "lr": 0.0001,
+    "wandb": false,
+    "save_dir": "experiments",
+    "patchcore_good_dir": "datasets/train/good",
+    "patchcore_test_dir": "datasets/test",
+    "threshold": 0.9
+  }
+}

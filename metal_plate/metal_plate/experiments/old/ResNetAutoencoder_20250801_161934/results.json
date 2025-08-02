@@ -1,0 +1,23 @@
+{
+  "train_loss": [
+    0.2584688067436218,
+    0.23898137360811234,
+    0.21229485422372818,
+    0.18833878636360168,
+    0.17222563177347183
+  ],
+  "test_loss": 0.2084943801164627,
+  "auroc": 0.4994582881906825,
+  "classification_report": "              precision    recall  f1-score   support\n\n           0       0.29      0.92      0.44        26\n           1       0.86      0.17      0.28        71\n\n    accuracy                           0.37        97\n   macro avg       0.57      0.55      0.36        97\nweighted avg       0.70      0.37      0.32        97\n",
+  "args": {
+    "model_name": "ResNetAutoencoder",
+    "batch_size": 32,
+    "epochs": 5,
+    "lr": 0.0001,
+    "wandb": false,
+    "save_dir": "experiments",
+    "patchcore_good_dir": "datasets/train/good",
+    "patchcore_test_dir": "datasets/test",
+    "threshold": 0.9
+  }
+}

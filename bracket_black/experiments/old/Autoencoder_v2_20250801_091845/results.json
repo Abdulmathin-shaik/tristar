@@ -1,0 +1,20 @@
+{
+  "train_loss": [
+    0.32964546978473663,
+    0.17403345853090285,
+    0.11669716760516166
+  ],
+  "test_loss": 0.1194897989432017,
+  "auroc": 0.5618351063829787,
+  "args": {
+    "model_name": "Autoencoder_v2",
+    "batch_size": 32,
+    "epochs": 3,
+    "lr": 0.0001,
+    "wandb": false,
+    "save_dir": "experiments",
+    "patchcore_good_dir": "datasets/train/good",
+    "patchcore_test_dir": "datasets/test",
+    "threshold": 0.9
+  }
+}
